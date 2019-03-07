@@ -6,4 +6,4 @@ To increase the success rate of the picons turning out OK, it is recommended to 
 ![2](https://user-images.githubusercontent.com/26902309/53982437-37ee6600-4115-11e9-98c1-f6703576b6c2.png)
 ![3](https://user-images.githubusercontent.com/26902309/53982447-3e7cdd80-4115-11e9-953c-797423cd4cc0.png)
 
-Doing this for a massive amount of files is a tedious job and we understand that it isn't always possible. If you see any Adobe related stuff in the metadata, it is highly recommended to do the above. If the file doesn't look OK in Inkscape it's not going to work.
+Doing this for a massive amount of files is a tedious job and we understand that it isn't always possible. If you see any Adobe related stuff in the metadata, it is highly recommended to do the above. If the file doesn't look OK in Inkscape, it's not going to work.
