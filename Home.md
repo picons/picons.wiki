@@ -5,3 +5,7 @@ Welcome to the picons wiki!
 - [Cleaning up svg on svgomg.net](https://github.com/picons/picons/issues/2258)
 
 - [Preview SVG files in Windows Explorer](https://github.com/picons/picons/wiki/How-to-preview-SVG-Files-in-Windows-Explorer)
+
+- Cropping logos with Paint.net
+
+- Cropping logos with Inkscape
