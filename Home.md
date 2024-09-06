@@ -6,6 +6,6 @@ Welcome to the picons wiki!
 
 - [Preview SVG files in Windows Explorer](https://github.com/picons/picons/wiki/How-to-preview-SVG-Files-in-Windows-Explorer)
 
-- Cropping logos with Paint.net
+- Cropping bitmap (PNG) logos with Paint.net
 
-- Cropping logos with Inkscape
+- Cropping vector (SVG) logos with Inkscape
